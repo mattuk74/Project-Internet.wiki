@@ -1,1 +1,1 @@
-This will be used for a diary for what i have done on the live stream
+This will be used for a diary for what i have done and what i plan on doing on the live streams
